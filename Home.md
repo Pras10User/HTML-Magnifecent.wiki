@@ -1,1 +1,3 @@
-Welcome to the HTML-Magnifecent wiki!
+# Welcome to the HTML-Magnifecent wiki
+## Briefing
+### Info
